@@ -3,7 +3,7 @@
 ```ts
 const ankit = {
   title: "B.Tech CSE Student",
-  stack: ["Java", "Python", "C",],
+  stack: ["Java", "Python", "C","HTML"],
   launchedProjects: [
     "HotelReservationSystem",
     "StockTradingPlatform",
