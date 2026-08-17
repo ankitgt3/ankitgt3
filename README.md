@@ -10,5 +10,5 @@ const ankit = {
     "StudentGradeTracker"
   ],
   status: "Building, learning, and leveling up 🚀",
-  openTo: ["Internships", "Backend Development", "Open Source Collaboration"]
+  openTo: ["Internships", "Backend Development"]
 };
